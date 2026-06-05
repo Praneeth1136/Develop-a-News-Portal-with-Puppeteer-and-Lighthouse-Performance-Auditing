@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="800" height="450" viewBox="0 0 800 450" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Background Gradient -->
+    <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0c16"/>
+      <stop offset="100%" stop-color="#14172a"/>
+    </linearGradient>
+    
+    <!-- Theme Gradient -->
+    <linearGradient id="grad-4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2196f3"/>
+      <stop offset="100%" stop-color="#e91e63"/>
+    </linearGradient>
+    
+    <!-- Glow filter for premium neon aesthetics -->
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="15" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+    </filter>
+  </defs>
+  
+  <!-- Solid background -->
+  <rect width="100%" height="100%" fill="url(#bg-grad)"/>
+  
+  <!-- Tech-style Grid Overlay -->
+  <path d="M 0,45 L 800,45 M 0,90 L 800,90 M 0,135 L 800,135 M 0,180 L 800,180 M 0,225 L 800,225 M 0,270 L 800,270 M 0,315 L 800,315 M 0,360 L 800,360 M 0,405 L 800,405" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.03"/>
+  <path d="M 80,0 L 80,450 M 160,0 L 160,450 M 240,0 L 240,450 M 320,0 L 320,450 M 400,0 L 400,450 M 480,0 L 480,450 M 560,0 L 560,450 M 640,0 L 640,450 M 720,0 L 720,450" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.03"/>
+  
+  <!-- Decorative Abstract Shape -->
+  <g transform="translate(0, 0)">
+    
+      <rect x="365" y="80" width="70" height="290" rx="10" fill="url(#grad-4)" opacity="0.8" filter="url(#glow)"/>
+      <rect x="255" y="190" width="290" height="70" rx="10" fill="url(#grad-4)" opacity="0.8" filter="url(#glow)"/>
+    
+  </g>
+  
+  <!-- Overlay Dark Vignette -->
+  <rect width="100%" height="100%" fill="none" stroke="#ffffff" stroke-width="1" opacity="0.05"/>
+  
+  <!-- Text Label -->
+  <text x="50" y="380" font-family="'Space Grotesk', sans-serif" font-size="36" font-weight="bold" fill="#ffffff" letter-spacing="-0.02em">Medical AI</text>
+  <text x="50" y="410" font-family="'Outfit', sans-serif" font-size="16" font-weight="600" fill="#2196f3" letter-spacing="0.1em" text-transform="uppercase">AETHER INSIGHTS • PART 4</text>
+</svg>
